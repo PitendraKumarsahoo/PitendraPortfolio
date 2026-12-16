@@ -11,20 +11,16 @@ const skillCategories = [
     skills: ["React", "Next.js", "Tailwind CSS", "HTML/CSS", "Framer Motion"],
   },
   {
-    title: "Backend & Database",
-    skills: ["Django", "Node.js", "MySQL", "PostgreSQL", "REST APIs"],
+    title: "Backend & Databases",
+    skills: ["Node.js", "Spring Boot", "SQL", "MySQL", "REST APIs"],
+  },
+  {
+    title: "AI & Machine Learning",
+    skills: ["Machine Learning", "Generative AI", "RAG", "Gemini AI"],
   },
   {
     title: "Cloud & DevOps",
-    skills: ["AWS", "Salesforce", "Docker", "Git", "Vercel"],
-  },
-  {
-    title: "AI & Data",
-    skills: ["Machine Learning", "Data Analytics", "Tableau", "Power BI", "Excel"],
-  },
-  {
-    title: "Blockchain & IoT",
-    skills: ["Hedera Hashgraph", "Smart Contracts", "Industry 4.0", "IIoT"],
+    skills: ["AWS", "Docker", "Git", "Vercel"],
   },
 ];
 

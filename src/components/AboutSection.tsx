@@ -1,18 +1,18 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { MapPin, GraduationCap, Calendar, Award } from "lucide-react";
+import { MapPin, GraduationCap, Calendar, Sparkles } from "lucide-react";
 import { ProfileCard } from "./ProfileCard";
 
 export const AboutSection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
-  const stats = [
-    { value: "7.9", label: "CGPA" },
-    { value: "15+", label: "Certifications" },
-    { value: "1.4K+", label: "LinkedIn Followers" },
-    { value: "2+", label: "Years Experience" },
+  const profileFacts = [
+    { value: "8.00/10", label: "CGPA" },
+    { value: "B.Tech CSE", label: "GIET University" },
+    { value: "2023–2027", label: "Degree timeline" },
+    { value: "Open", label: "Internships & full-time roles" },
   ];
 
   return (
@@ -44,18 +44,10 @@ export const AboutSection = () => {
             className="lg:col-span-2"
           >
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-              I am a B.Tech Computer Science and Engineering student at GIET University, Gunupur, 
-              passionate about building innovative solutions for real-world problems. I have practical 
-              experience in <span className="text-foreground font-medium">web development</span>, 
-              <span className="text-foreground font-medium">data analysis</span>, and 
-              <span className="text-foreground font-medium">machine learning</span>, and I enjoy 
-              turning ideas into functional applications.
+              I am Pitendra Kumar Sahoo, a B.Tech Computer Science and Engineering student at GIET University, Gunupur. I enjoy building practical software and exploring how technology can solve real-world problems.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              I have participated in hackathons and coding competitions, earning recognition for 
-              my projects. As a <span className="text-foreground font-medium">NASA Citizen Scientist</span>, 
-              I contribute to real astronomical research, and I am always eager to learn new skills 
-              and explore emerging technologies.
+              My interests include <span className="text-foreground font-medium">software development</span>, <span className="text-foreground font-medium">backend engineering</span>, <span className="text-foreground font-medium">AI/ML</span>, and <span className="text-foreground font-medium">cloud computing</span>. I am available for internships and full-time opportunities.
             </p>
 
             {/* Info Cards */}
@@ -83,17 +75,17 @@ export const AboutSection = () => {
                   <Calendar className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-sm">Batch</p>
-                  <p className="text-muted-foreground text-xs">2023 - 2027</p>
+                  <p className="font-medium text-sm">CGPA</p>
+                  <p className="text-muted-foreground text-xs">8.00 / 10</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 rounded-xl glass">
                 <div className="p-2 rounded-lg bg-primary/10">
-                  <Award className="w-5 h-5 text-primary" />
+                  <Sparkles className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-sm">Achievements</p>
-                  <p className="text-muted-foreground text-xs">Hackathon Winner</p>
+                  <p className="font-medium text-sm">Focus Areas</p>
+                  <p className="text-muted-foreground text-xs">Software · AI/ML · Cloud</p>
                 </div>
               </div>
             </div>
@@ -106,7 +98,7 @@ export const AboutSection = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:col-span-3"
           >
-            {stats.map((stat, index) => (
+            {profileFacts.map((stat) => (
               <div
                 key={stat.label}
                 className="p-6 rounded-2xl glass text-center hover-lift"

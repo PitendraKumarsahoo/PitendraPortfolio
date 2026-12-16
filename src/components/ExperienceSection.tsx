@@ -1,41 +1,41 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Rocket, Building, GraduationCap } from "lucide-react";
+import { Building, GraduationCap, Code2 } from "lucide-react";
 
 const experiences = [
   {
-    title: "NASA Citizen Scientist",
-    company: "NASA - National Aeronautics and Space Administration",
-    period: "Feb 2024 - Present",
-    location: "Remote, Washington, USA",
-    description: "Contributing to real astronomical research through citizen science programs. Engaged in academic research, astrophysics analysis, and collaborative scientific discovery initiatives.",
-    icon: Rocket,
-    type: "work",
-  },
-  {
     title: "Data Analytics Intern",
-    company: "CTTC Bhubaneswar (Ministry of MSME)",
-    period: "May 2025 - Jun 2025",
+    company: "Central Tool Room & Training Centre (CTTC), MSME",
+    period: "May–June 2025 · 1 month",
     location: "Bhubaneswar, India",
     description: "Completed 1-month internship focused on Python for Data Analysis, SQL/MySQL, Machine Learning, Tableau visualization, and Advanced Excel. Built Student Performance Analysis project.",
     icon: Building,
     type: "work",
   },
   {
-    title: "AI + Sustainability Virtual Intern",
-    company: "IBM SkillsBuild x 1M1B",
-    period: "2025",
+    title: "AI & Sustainability Virtual Intern",
+    company: "IBM SkillsBuild × 1M1B",
+    period: "Jan–Feb 2026",
     location: "Virtual",
-    description: "Explored AI applications for sustainable solutions. Gained hands-on experience with data-driven insights and problem-solving for real-world sustainability challenges.",
+    description: "Virtual internship focused on AI and sustainability.",
     icon: Building,
+    type: "work",
+  },
+  {
+    title: "MERN / Full Stack Developer Intern",
+    company: "EduSkills Academy × AICTE",
+    period: "Jan–March 2026 · 8 weeks",
+    location: "Virtual",
+    description: "Full stack development internship.",
+    icon: Code2,
     type: "work",
   },
   {
     title: "B.Tech Computer Science & Engineering",
     company: "GIET University Gunupur",
-    period: "Aug 2023 - Aug 2027",
+    period: "2023–2027",
     location: "Gunupur, Odisha",
-    description: "Pursuing undergraduate degree with CGPA 7.9. Active participant in hackathons, coding competitions, and tech workshops. Skills: Web Dev, ML, Data Analysis.",
+    description: "B.Tech Computer Science and Engineering · CGPA 8.00/10.",
     icon: GraduationCap,
     type: "education",
   },

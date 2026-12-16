@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, ChevronDown, Rocket, Star, ArrowRight, Eye } from "lucide-react";
+import { Github, Linkedin, Mail, ChevronDown, ArrowRight, Eye } from "lucide-react";
 import { FloatingElements } from "./FloatingElements";
 
 export const HeroSection = () => {
@@ -43,35 +43,15 @@ export const HeroSection = () => {
 
       <div className="container mx-auto px-4 md:px-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Animated Stars */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.05 }}
-            className="flex items-center justify-center gap-1 mb-4"
-          >
-            {[...Array(5)].map((_, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, rotate: -180 }}
-                animate={{ opacity: 1, rotate: 0 }}
-                transition={{ duration: 0.4, delay: 0.1 * i }}
-              >
-                <Star className="w-4 h-4 fill-yellow-500/80 text-yellow-500/80" />
-              </motion.div>
-            ))}
-          </motion.div>
-
-          {/* NASA Badge */}
+          {/* Professional Focus */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 gradient-border"
           >
-            <Rocket className="w-4 h-4 text-primary animate-pulse" />
-            <span className="text-sm font-medium text-muted-foreground">NASA Citizen Scientist</span>
-            <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            <span className="text-sm font-medium text-muted-foreground">Software Engineer · Full Stack · AI/ML</span>
           </motion.div>
 
           {/* Name with Enhanced Animation */}
@@ -104,17 +84,14 @@ export const HeroSection = () => {
             </motion.span>
           </motion.h1>
 
-          {/* Title with Typing Effect */}
+          {/* Professional Title */}
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto"
           >
-            Undergraduate Computer Science & Engineering student passionate about 
-            <span className="text-foreground font-medium"> AI</span>,{" "}
-            <span className="text-foreground font-medium">Cloud Computing</span>, and{" "}
-            <span className="text-foreground font-medium">Innovative Solutions</span>
+            B.Tech Computer Science & Engineering student at GIET University, focused on software development, backend engineering, AI/ML, and cloud computing.
           </motion.p>
 
           {/* Animated Tag Line */}
@@ -126,7 +103,7 @@ export const HeroSection = () => {
           >
             <span className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              Available for Opportunities
+              Available for Internships & Full-Time Opportunities
             </span>
             <span className="hidden md:block">|</span>
             <span className="hidden md:flex items-center gap-2">

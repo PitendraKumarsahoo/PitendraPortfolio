@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 
 const technologies = [
-  "React", "Next.js", "TypeScript", "Python", "Django", "Node.js",
-  "Tailwind CSS", "PostgreSQL", "AWS", "Docker", "Git", "Vercel",
-  "Machine Learning", "Tableau", "Power BI", "Salesforce", "Hedera",
+  "Python", "Java", "JavaScript", "TypeScript", "React", "Next.js",
+  "Node.js", "Spring Boot", "SQL", "Machine Learning", "Generative AI",
+  "RAG", "Docker", "AWS", "Git",
 ];
 
 export const TechStackMarquee = () => {
